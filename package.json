@@ -23,7 +23,7 @@
     "elm-review": "^2.13.5",
     "elm-tooling": "^1.17.0",
     "typescript": "^7.0.2",
-    "vite": "^8.3.6",
+    "vite": "^8.4.1",
     "vite-plugin-elm": "^4.0.0"
   },
   "dependencies": {
