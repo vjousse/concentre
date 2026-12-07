@@ -9,6 +9,7 @@
   <url type="homepage">https://concentre.org</url>
   <url type="vcs-browser">https://github.com/vjousse/concentre</url>
   <url type="bugtracker">https://github.com/vjousse/concentre/issues</url>
+  <url type="donation">https://ko-fi.com/vjousse</url>
   <description>
     <p>
       Concentré (formerly Pomodorolm) is a simple, good looking and configurable focus timer, inspired by the Pomodoro® Technique. Work in focused rounds, take short breaks between them, and a longer break every few rounds.
