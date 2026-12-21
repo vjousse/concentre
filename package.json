@@ -22,7 +22,7 @@
     "elm-debug-transformer": "^1.2.1",
     "elm-review": "^2.13.5",
     "elm-tooling": "^1.17.0",
-    "typescript": "^7.0.2",
+    "typescript": "^7.1.2",
     "vite": "^8.4.1",
     "vite-plugin-elm": "^4.0.0"
   },
