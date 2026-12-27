@@ -1,8 +1,8 @@
 {
-    "tools": {
-        "elm": "0.19.1",
-        "elm-format": "0.8.7",
-        "elm-json": "0.2.13",
-        "elm-test-rs": "3.0.0"
-    }
+  "tools": {
+    "elm": "0.19.3",
+    "elm-format": "0.8.8",
+    "elm-json": "0.2.13",
+    "elm-test-rs": "3.2.0"
+  }
 }

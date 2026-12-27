@@ -1,0 +1,77 @@
+diff --git a/shelm b/shelm
+index 8fa98ed..9d757dc 100755
+--- a/shelm
++++ b/shelm
+@@ -29,8 +29,8 @@ init() {
+ 		pkgdir="$elmhome"/.elm/0.19.0/package
+ 		registry="$pkgdir"/versions.dat
+ 		;;
+-	0.19.1)
+-		pkgdir="$elmhome"/.elm/0.19.1/packages
++	0.19.1|0.19.3)
++		pkgdir="$elmhome/.elm/$elmversion/packages"
+ 		registry="$pkgdir"/registry.dat
+ 		;;
+ 	*)
+@@ -255,6 +255,51 @@ build_registry_dat() {
+ 	)
+ }
+ 
++# Little-endian encoding of integers as $2 bytes
++encode_int_le() {
++	for ((i = 0; i < $2; i++)); do
++		encode_byte $((($1 >> (8 * i)) & 255))
++	done
++}
++
++# Build Elm 0.19.3 registry.dat
++#
++# Same content as for 0.19.1, but integers are little-endian and the number of
++# packages and of extra versions are stored on 4 bytes instead of 8.
++# See eRegistry in builder/src/Deps/Registry.hs of the Elm compiler.
++build_registry_dat_le() {
++	cd "$pkgdir" || return
++	count=$(list_dependencies | wc -l)
++	(
++		# total number of versions
++		encode_int_le "$count" 8
++		# number of packages
++		encode_int_le "$count" 4
++
++		list_dependencies \
++			| sort -t / -k 1,1 -k 2,2 \
++			| while IFS=/ read -r author project version
++		do
++			pkg=$author/$project
++			# shellcheck disable=SC2031
++			[ "$pkg" = "${prevpkg:-}" ] && fail "multiple versions of package $pkg"
++			prevpkg="$author"/"$project"
++
++			encode_string_short "$author"
++			encode_string_short "$project"
++
++			# newest (only) version
++			IFS=. read -ra vparts <<< "$version"
++			encode_byte "${vparts[0]}"
++			encode_byte "${vparts[1]}"
++			encode_byte "${vparts[2]}"
++
++			# number of extra versions
++			encode_int_le 0 4
++		done
++	)
++}
++
+ # generate a registry file appropriate to the Elm version,
+ # based on previously fetched dependencies
+ generate() {
+@@ -266,6 +311,9 @@ generate() {
+ 	0.19.1)
+ 		build_registry_dat > "$registry"
+ 		;;
++	0.19.3)
++		build_registry_dat_le > "$registry"
++		;;
+ 	esac
+ }
+ 
