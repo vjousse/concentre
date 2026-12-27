@@ -8,7 +8,7 @@ platforms:
   arm64:
 
 version: "1.0.0"
-summary: Focus timer with rounds and breaks
+summary: Pomodoro-style focus timer
 description: |
   Concentré (formerly Pomodorolm) is a simple and configurable focus timer. Work in focused rounds, take short breaks between them, and a longer break every few rounds. The timer circle and the tray icon change color as time runs out, so the remaining time is always visible.
 

@@ -1,6 +1,6 @@
 [Desktop Entry]
 Categories={{categories}}
-Comment=Focus timer with rounds and breaks
+Comment=Pomodoro-style focus timer
 Exec={{exec}}
 StartupWMClass={{exec}}
 Icon={{icon}}
