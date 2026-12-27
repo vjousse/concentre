@@ -2,7 +2,7 @@
 Type=Application
 
 Name=Concentré
-Comment=Pomodoro-style focus timer
+Comment=Pomodoro style focus timer
 Icon=org.jousse.vincent.Pomodorolm
 Exec=pomodorolm
 Terminal=false

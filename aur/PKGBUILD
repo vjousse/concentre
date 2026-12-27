@@ -2,7 +2,7 @@
 pkgname=concentre-bin
 pkgver=1.0.0
 pkgrel=1
-pkgdesc="Pomodoro-style focus timer (formerly Pomodorolm)"
+pkgdesc="Pomodoro style focus timer (formerly Pomodorolm)"
 arch=('x86_64')
 url="https://github.com/vjousse/concentre"
 license=('AGPL-3.0-only')
