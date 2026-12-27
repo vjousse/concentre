@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+## [[app-v1.0.1](https://github.com/vjousse/concentre/releases/tag/app-v1.0.1)] - 2026-12-27
+
+### ⚙️ Miscellaneous Tasks
+
+- Update deps ([#403](https://github.com/vjousse/concentre/issues/403))
+- Enhance seo ([#404](https://github.com/vjousse/concentre/issues/404))
+
 ## [[app-v1.0.0](https://github.com/vjousse/concentre/releases/tag/app-v1.0.0)] - 2026-11-28
 
 ### 🚀 Features
@@ -32,9 +39,6 @@ All notable changes to this project will be documented in this file.
 - Fix flatpak build ([#377](https://github.com/vjousse/concentre/issues/377))
 - Update deps ([#383](https://github.com/vjousse/concentre/issues/383))
 - Update npm and tauri deps ([#389](https://github.com/vjousse/concentre/issues/389))
-- Add back pomodoro keyword to flathub
-- Add pomodoro mention in description
-- Avoid noise in CHANGELOG
 
 ## [[app-v0.10.1](https://github.com/vjousse/concentre/releases/tag/app-v0.10.1)] - 2026-11-02
 
