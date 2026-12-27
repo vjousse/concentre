@@ -2,7 +2,7 @@
 <component type="desktop-application">
   <id>org.jousse.vincent.Pomodorolm</id>
   <name>Concentré</name>
-  <summary>Focus timer with rounds and breaks</summary>
+  <summary>Pomodoro style focus timer</summary>
   <developer_name>Vincent Jousse</developer_name>
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>AGPL-3.0-only</project_license>
