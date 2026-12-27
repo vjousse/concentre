@@ -16,15 +16,15 @@
     "test": "npm run test:elm && npm run test:rust"
   },
   "devDependencies": {
-    "@lydell/elm": "^0.19.1-14",
+    "elm": "^0.19.3-0",
     "@tauri-apps/cli": "^2",
-    "@types/node": "^26.2.0",
+    "@types/node": "^26.6.12",
     "elm-debug-transformer": "^1.2.1",
     "elm-review": "^2.13.5",
-    "elm-tooling": "^1.17.0",
-    "typescript": "^7.0.2",
-    "vite": "^8.4.1",
-    "vite-plugin-elm": "^4.0.0"
+    "elm-tooling": "^1.21.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4",
+    "vite-plugin-elm": "^4.2.0"
   },
   "dependencies": {
     "@tauri-apps/api": "~2.13.0",

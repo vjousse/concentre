@@ -27,6 +27,9 @@ sources = []
 with open(args.elm_json, "r") as file:
     elm_json_content = json.load(file)
 
+    # Elm looks for its packages in `$ELM_HOME/<elm version>/packages`
+    elm_version = elm_json_content["elm-version"]
+
     dependencies = {}
     # `elm make` verifies the test dependencies too, even if it doesn't build them
     for section in ("dependencies", "test-dependencies"):
@@ -43,7 +46,7 @@ with open(args.elm_json, "r") as file:
             "type": "archive",
             "archive-type": "tar-gzip",
             "url": github_url,
-            "dest": f"elm-stuff/home/.elm/0.19.1/packages/{package_name}/{version_number}/",
+            "dest": f"elm-stuff/home/.elm/{elm_version}/packages/{package_name}/{version_number}/",
             "strip-components": 1,
         }
 
